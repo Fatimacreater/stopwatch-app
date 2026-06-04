@@ -109,4 +109,5 @@ It allows users to start, stop, and reset the timer with a clean and minimal UI.
 ## 👨‍💻 Author
 
 Built while learning JavaScript fundamentals and DOM manipulation.
+<img width="645" height="476" alt="image" src="https://github.com/user-attachments/assets/86e69830-88a4-4198-ae1d-a1da62537f68" />
 
